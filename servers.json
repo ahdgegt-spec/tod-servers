@@ -1,5 +1,5 @@
 {
   "sources": [
-    { "name": "سيرفر 1", "url": "https://gist.githubusercontent.com/ahdgegt-spec/48d0f3ae1623f95d63743225ed39bff6/raw/14a2df23fde9e7111430543a624cc5ffeadbf17a/sports.m3u" }
+    { "name": "سيرفر 1", "url": "http://31.43.191.125:8080/get.php?username=VIP011271736758320301&password=7e83554f9796&type=m3u_plus&output=ts" }
   ]
 }
