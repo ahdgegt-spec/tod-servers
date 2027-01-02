@@ -1,6 +1,6 @@
 {
   "sources": [
-    { "name": "سيرفر 1", "url": "https://gist.githubusercontent.com/ahdgegt-spec/f40281902e57500f599ca54a8fa502e8/raw/sports.m3u" },
+    { "name": "سيرفر 1", "url": "https://gist.githubusercontent.com/ahdgegt-spec/f40281902e57500f599ca54a8fa502e8/raw/14bb7ca6fbcefb55f18becccdabff724a4d89054/sports.m3u" },
     { "name": "سيرفر 2", "url": "http://octopustv.xyz:80/get.php?username=5124584151&password=7972790963&type=m3u_plus" }
   ]
 }
