@@ -1,5 +1,5 @@
 {
   "sources": [
-    { "name": "سيرفر 1", "url": "http://pro.netmos.ovh:7355/get.php?username=31534790410213067&password=U09ZEDdu%406X%21PeD&type=m3u_plus&output=m3u8" }
+    { "name": "سيرفر 1", "url": "https://gist.githubusercontent.com/ahdgegt-spec/f40281902e57500f599ca54a8fa502e8/raw/14bb7ca6fbcefb55f18becccdabff724a4d89054/sports.m3u" }
   ]
 }
